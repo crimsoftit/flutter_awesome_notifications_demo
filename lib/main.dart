@@ -1,4 +1,3 @@
-import 'package:awesome_notifications/awesome_notifications.dart';
 import 'package:awesome_notifications_demo/screens/home_screen.dart'
     show CHomeScreen;
 import 'package:awesome_notifications_demo/services/alert_services.dart'
